@@ -7,7 +7,7 @@ public class PlayerMovement : MonoBehaviour {
     public Joystick movementJoystic;
     public Rigidbody rigidbody;
 
-    public float playerSpeed = 10f;
+    public float playerSpeed = 3f;
     public float playerJump = 0f;
 
     public Vector3 movement = new Vector3(0f, 0f, 0f);
@@ -23,5 +23,7 @@ public class PlayerMovement : MonoBehaviour {
         movement.Set(movementJoystic.Horizontal * playerSpeed, 0f * playerJump, movementJoystic.Vertical * playerSpeed);
 
         rigidbody.velocity = movement;
+
+        Debug.Log("Horizontal Movement: " + movementJoystic.Horizontal + "    " + "Vertical Movement: " + movementJoystic.Vertical);
     }
 }

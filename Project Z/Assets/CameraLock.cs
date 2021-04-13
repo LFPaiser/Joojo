@@ -11,6 +11,8 @@ public class CameraLock : MonoBehaviour
     
     public Vector3 cameraPosition;
     public Quaternion cameraRotation;
+
+    
     void Update()
     {
         camera = FindObjectOfType<Camera>();
